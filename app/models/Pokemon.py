@@ -13,6 +13,7 @@ class Pokemon:
         self.sp_def = dico["Sp_Def"]
         self.speed = dico["Speed"]
         self.hp = dico["HP"]
+        # self.image_url = dico.get("Image_Url", "")  # Assurez-vous que la clé existe dans le dictionnaire   
 
     def getGlobalDefense(self):
         # calcul arbitraire sans réelle justification pour illustrer l'intérêt 
@@ -35,6 +36,7 @@ class Pokemon:
             "sp_atk": self.sp_atk,
             "sp_def": self.sp_def,
             "speed": self.speed,
-            "hp": self.hp
+            "hp": self.hp,
+            # "image_url": self.image_url
         }
 
